@@ -1,5 +1,5 @@
 Welcome to the beginner-devops-cicd wiki!
 
-echo 'hello, world'
+## echo 'hello, world'
 
-# learning cicd with githubactions
+ ### # learning cicd with githubactions
